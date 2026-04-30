@@ -1,59 +1,51 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Gourmet Express - Enterprise Food Ordering System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Gourmet Express is a high-performance, multi-vendor food ordering platform built with **Laravel 11**. It transforms the food delivery experience by connecting Customers, Restaurant Owners, and Drivers through a unified, secure, and feature-rich ecosystem.
 
-## About Laravel
+## 🚀 Key Systems & Features
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### 1. Multi-Role Authentication (RBAC)
+- **Admin**: Full platform control, restaurant onboarding, and financial reporting.
+- **Restaurant Owner**: Dedicated dashboard to manage menu, orders, and restaurant status.
+- **Driver**: Real-time order assignment and delivery status management.
+- **Customer**: Premium ordering experience with wallet, favorites, and order tracking.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 2. Operational Excellence
+- **Multi-Vendor Engine**: Support for multiple restaurants and branches.
+- **Dynamic Menu**: Sizes, extras, and variants with automatic price adjustments.
+- **Delivery Zones**: Geographic-based delivery fees and minimum order amounts.
+- **Smart Coupon System**: Fixed and percentage-based promotional codes.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 3. Financial & Loyalty
+- **Digital Wallet & 5% Cashback**: Automated loyalty system for customer retention.
+- **Stripe Integration**: Secure online payments with webhook verification.
+- **Automated Invoicing**: Professional PDF-ready invoices generated upon payment.
+- **Commission System**: Automated tracking of platform fees per restaurant.
 
-## Learning Laravel
+### 4. Advanced Logistics & Support
+- **Live Order Tracking**: API-ready GPS tracking for drivers.
+- **Support Ticket System**: In-app customer support and dispute resolution.
+- **Audit Logs**: Comprehensive tracking of all administrative actions.
+- **Queue System**: Background processing for notifications and financials.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 🛠 Tech Stack
+- **Framework**: Laravel 11
+- **Architecture**: Service/Repository Pattern, SOLID Principles
+- **Security**: Laravel Sanctum, Role-based Middleware, Audit Logging
+- **Database**: MySQL / PostgreSQL
+- **Frontend**: Blade Templates, Vanilla CSS Design System
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 📦 Installation
+1. Clone the repository: `git clone https://github.com/AbdelrahmanSaber74/Food_Order.git`
+2. Install dependencies: `composer install && npm install`
+3. Configure environment: `cp .env.example .env` and update database credentials.
+4. Run migrations & seeders: `php artisan migrate --seed`
+5. Serve the app: `php artisan serve`
 
-## Laravel Sponsors
+## 🛡 Security Features
+- **Audit Logs**: Tracks all sensitive admin operations.
+- **CSRF & XSS Protection**: Standard Laravel security headers.
+- **Stripe Webhook Verification**: Prevents fraudulent payment confirmations.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+Built with ❤️ by Abdelrahman Saber & Antigravity AI
