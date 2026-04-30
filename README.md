@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍽️ Gourmet Express
+# 🍽️ Foodly
 ### Enterprise-Grade Multi-Vendor Food Ordering Platform
 
 *Connecting Customers, Restaurants, and Drivers through a unified, secure, and scalable ecosystem*
@@ -23,7 +23,7 @@
 
 ## 📖 Overview
 
-**Gourmet Express** is a high-performance, production-ready multi-vendor food delivery marketplace built with **Laravel 12**. It provides a complete ecosystem for customers to discover and order food, restaurant owners to manage their operations, and drivers to handle deliveries — all orchestrated through a powerful admin dashboard.
+**Foodly** is a high-performance, production-ready multi-vendor food delivery marketplace built with **Laravel 12**. It provides a complete ecosystem for customers to discover and order food, restaurant owners to manage their operations, and drivers to handle deliveries — all orchestrated through a powerful admin dashboard.
 
 The platform is engineered with **Clean Architecture principles**, applying the Service Layer + Repository Pattern to ensure a maintainable, testable, and scalable codebase ready for enterprise deployment.
 
