@@ -211,7 +211,7 @@ Repository   Events dispatched
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AbdelrahmanSaber74/Food_Order.git
+git clone https://github.com/AbdelrahmanSaber74/Foodly.git
 cd Food_Order
 
 # 2. Install PHP dependencies
